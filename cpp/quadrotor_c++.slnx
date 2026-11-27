@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="quadrotor_c++.vcxproj" Id="6c440b73-33ac-4102-b8d3-94fcb7694327" />
+</Solution>
